@@ -1,5 +1,9 @@
 import os
 
 def login():
-    print("Login successful!")
-    return True
+    if os.getenv("USERNAME") is not None:
+        print("Login successful!")
+        return True
+    else:
+        print("Login failed!")
+        return False
